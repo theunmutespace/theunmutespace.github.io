@@ -689,10 +689,22 @@ html{-webkit-tap-highlight-color:rgba(20,33,61,.08)}
   hold.addEventListener('click', start);
   const listen = document.getElementById('listen');
   if (!('speechSynthesis' in window)) listen.hidden = true;
+  // 맥·윈도·폰에서 자연스러운 목소리 순서. 장난감 목소리(Albert, Bad News, Zarvox 등)는 빼요.
+  const GOOD = ['Google US English', 'Samantha', 'Ava', 'Allison', 'Susan', 'Zoe', 'Nicky', 'Joelle', 'Evan', 'Nathan', 'Tom', 'Alex', 'Microsoft Aria', 'Microsoft Jenny', 'Microsoft Guy', 'Microsoft Zira', 'Google UK English Female', 'Karen', 'Daniel', 'Moira'];
+  const ODD = /albert|bad news|bahh|bells|boing|bubbles|cellos|fred|good news|jester|junior|kathy|organ|ralph|superstar|trinoids|whisper|wobble|zarvox|grandpa|grandma|eddy|flo|reed|rocko|sandy|shelley/i;
+  let voices = [];
+  const loadVoices = () => { voices = speechSynthesis.getVoices(); };
+  if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.addEventListener('voiceschanged', loadVoices); }
+  const pickVoice = () => {
+    if (!voices.length) loadVoices();
+    const en = voices.filter(x => /^en/i.test(x.lang) && !ODD.test(x.name));
+    for (const g of GOOD) { const hit = en.filter(x => x.name.indexOf(g) === 0); const best = hit.find(x => /premium|enhanced|natural/i.test(x.name)) || hit[0]; if (best) return best; }
+    return en.find(x => /en(-|_)US/i.test(x.lang)) || en[0] || null;
+  };
   listen.addEventListener('click', () => {
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(target); u.lang = 'en-US'; u.rate = 0.9;
-    const v = speechSynthesis.getVoices().find(x => /^en(-|_)US/i.test(x.lang)); if (v) u.voice = v;
+    const v = pickVoice(); if (v) u.voice = v;
     speechSynthesis.speak(u);
   });
   const setTarget = t => { target = t; targetEl.textContent = '“' + t + '”'; heard.hidden = true; say('마이크를 누르고 위 문장을 소리 내서 읽어 보세요.'); };
