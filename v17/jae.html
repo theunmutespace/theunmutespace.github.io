@@ -685,6 +685,24 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
 }
 @media (max-width:360px){ .brand small{display:none} }
 #mentor.page-top{overflow:hidden}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:900px;margin:10px auto 0}
+.dl-card{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;padding:24px 26px;border-radius:24px;background:#fff;box-shadow:0 10px 30px rgba(20,33,61,.08);color:var(--ink);text-decoration:none;transition:transform 300ms var(--ease),box-shadow 300ms ease}
+.dl-card:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(20,33,61,.13)}
+.dl-ic{grid-row:1/4;width:54px;height:64px;border-radius:12px;background:var(--lime);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+.dl-card b{font-size:18px;letter-spacing:-.01em}
+.dl-card small{font-size:14px;color:#6E6E73}
+.dl-card .ch-go{padding-top:4px}
+.fr-tabs{justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.fr-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.fr-list li{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#F5F5F7;border-radius:18px;padding:16px 18px 16px 22px}
+#words .fr-list li{background:#fff;box-shadow:0 4px 14px rgba(20,33,61,.05)}
+.fr-list .en{font-size:18px;font-weight:700;letter-spacing:-.01em;margin:0}
+.fr-list .ko,.fr-list .ex{margin:4px 0 0;font-size:15px;color:#6E6E73}
+.fr-list .mean{font-weight:500;font-size:15px;color:var(--lime);margin-left:6px}
+.say{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 8px rgba(20,33,61,.1);font-size:18px;cursor:pointer;transition:transform 200ms var(--ease)}
+#words .say{background:#F5F5F7;box-shadow:none}
+.say:hover{transform:scale(1.06)} .say.on{background:var(--tint)}
+@media (max-width:900px){ .dl{grid-template-columns:1fr} .fr-list .en{font-size:16px} }
 </style>
 </head>
 <body>
@@ -698,6 +716,7 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="jae.html" aria-current="page">JAE 팀장</a>
+      <a href="free.html">무료 자료</a>
       <a href="trial-class.html">10분 회화 체험</a>
       <a href="trial-5days.html">5일 무료 체험</a>
       <a href="faq.html">자주 묻는 질문</a>
@@ -717,6 +736,7 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
   <nav class="drawer" id="drawer" aria-label="메뉴" hidden>
     <a href="index.html">처음으로</a>
     <a href="jae.html" aria-current="page">JAE 팀장</a>
+    <a href="free.html">무료 자료 (문장·단어)</a>
     <a href="trial-class.html">선생님과 10분 회화 체험</a>
     <a href="trial-5days.html">JAE 팀장과 5일 무료 체험</a>
     <a href="faq.html">자주 묻는 질문</a>
@@ -791,7 +811,7 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
         </div>
         <div>
           <h3>무료</h3>
-          <ul><li><a href="index.html#pick">막힐 때 한 문장</a></li><li><a href="https://drive.google.com/file/d/1LqNja43qE-VbrVbiTjK9_-a5irZWlBms/view" target="_blank" rel="noopener">무료 자료 (PDF)</a></li></ul>
+          <ul><li><a href="free.html">상황별 문장·단어</a></li><li><a href="files/unmute-english-kit.pdf" download>문장·단어 모음 (PDF)</a></li><li><a href="https://drive.google.com/file/d/1LqNja43qE-VbrVbiTjK9_-a5irZWlBms/view" target="_blank" rel="noopener">무료 자료 (PDF)</a></li></ul>
         </div>
         <div>
           <h3>함께</h3>
