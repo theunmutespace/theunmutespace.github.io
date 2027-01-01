@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>언뮤트 · 말문 트는 영어회화</title>
-<meta name="description" content="영어, 아는데 입이 안 떨어진다면. 선생님과 1:1로 먼저 말해 보는 무료 레벨테스트와 5일 영어 말하기 챌린지.">
+<meta name="description" content="영어, 아는데 입이 안 떨어진다면. 5일 동안 매일 한 문장, JAE 팀장이 1:1로 피드백해 드리는 5일 무료 체험.">
 <meta name="theme-color" content="#F1F0EB">
 <meta property="og:title" content="언뮤트 · 말문 트는 영어회화">
-<meta property="og:description" content="5일 영어 말하기 챌린지 1기 대기자 등록, 무료 레벨테스트 신청">
+<meta property="og:description" content="5일 무료 체험 · 매일 한 문장 1:1 피드백">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -601,6 +601,10 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
   .steps3{flex-direction:column;align-items:stretch;max-width:340px}
 }
 /* v16 */
+.close .scene{color:rgba(255,255,255,.75);font-size:clamp(16px,1.4vw,19px);margin:0 0 14px}
+.wait-form .trust{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0 0;font-size:14px;color:var(--ink-2)}
+.wait-form .trust img{border-radius:50%}
+#waitlist .steps3{margin-bottom:36px}
 .hero3{min-height:min(100vh,980px);display:flex;align-items:center;padding:clamp(100px,12vh,130px) 0 0!important;overflow:hidden}
 .hero3 .wrap{width:100%;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:end!important}
 .hero3 .h-text{align-self:center;padding-bottom:clamp(40px,6vw,90px)}
@@ -652,12 +656,11 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
       <a href="#check">나의 고민</a>
       <a href="#pick">한 문장 연습</a>
       <a href="#mentor">JAE 팀장</a>
-      <a href="#how">레벨테스트</a>
-      <a href="#waitlist">5일 챌린지</a>
+      <a href="#waitlist">무료 체험</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
     <div class="bar-act">
-      <a class="btn sm line" href="#how">무료 레벨테스트</a>
+      <a class="btn sm line" href="#waitlist">무료 체험</a>
       <button class="btn sm menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="drawer">메뉴</button>
     </div>
   </div>
@@ -665,10 +668,8 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
     <a href="#check">나의 고민</a>
       <a href="#pick">한 문장 연습</a>
     <a href="#mentor">JAE 팀장</a>
-    <a href="#how">레벨테스트</a>
-    <a href="#waitlist">5일 챌린지</a>
+    <a href="#waitlist">무료 체험</a>
     <a href="#faq">자주 묻는 질문</a>
-    <a href="https://forms.gle/FcbpLiPYfmcZhzoZ8" target="_blank" rel="noopener">무료 레벨테스트 신청 ↗</a>
   </nav>
 </header>
 
@@ -769,48 +770,37 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
   </div>
 </section>
 
-<section class="sec" id="how">
-  <div class="wrap">
-    <div class="head center">
-      <h2>혼자 하기 어렵다면</h2>
-      <p class="lede">선생님과 1:1로 7~8분만 이야기해 보세요.<br>어디서 막히는지 알려 드려요.</p>
-    </div>
-    <ol class="steps3">
-      <li><b>1</b><span>신청서 보내기</span></li>
-      <li><b>2</b><span>줌에서 선생님과 대화</span></li>
-      <li><b>3</b><span>결과 보고 직접 결정</span></li>
-    </ol>
-    <div class="center-cta">
-      <a class="btn lime big-cta" href="https://forms.gle/FcbpLiPYfmcZhzoZ8" target="_blank" rel="noopener">무료 레벨테스트 신청<span class="arr">↗</span></a>
-      <p class="trust"><img src="data:image/webp;base64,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" width="28" height="28" alt="" class="av-xs">JAE 팀장가 직접 연락드려요 · 비용 없음</p>
-    </div>
-  </div>
-</section>
-
 <section class="sec wait band-white" id="waitlist" aria-labelledby="waitTitle">
   <div class="wrap">
     <div class="head center">
-      <h2 id="waitTitle">먼저 가볍게 해 보고 싶다면</h2>
-      <p class="lede">5일 영어 말하기 챌린지 1기 대기자를 받고 있어요.<br>매일 한 문장, 제가 1:1로 피드백을 드려요. 무료예요.</p>
+      <h2 id="waitTitle">5일 무료 체험</h2>
+      <p class="lede">1월 말하기 챌린지예요.<br>5일 동안 매일 한 문장, 제가 1:1로 피드백을 드려요.</p>
     </div>
+    <ol class="steps3">
+      <li><b>1</b><span>이름·연락처 남기기</span></li>
+      <li><b>2</b><span>5일간 매일 한 문장 말하기</span></li>
+      <li><b>3</b><span>JAE 팀장의 1:1 피드백</span></li>
+    </ol>
     <div class="wait-grid">
       <div class="queue">
         <div class="seats-band" id="band" aria-live="polite">
-          <p class="band-text" id="bandText">1기 대기자를 받고 있어요</p>
+          <p class="band-text" id="bandText">1월 정원 10명 · 선착순</p>
           <div class="seats" id="seats" aria-hidden="true" hidden></div>
         </div>
         <p class="queue-cap" id="qCap" hidden>신청 순서대로</p>
-        <ol class="tickets" id="tickets" aria-label="대기자 명단" hidden></ol>
+        <ol class="tickets" id="tickets" aria-label="신청자 명단" hidden></ol>
         <p class="queue-note small" id="queueNote" hidden></p>
       </div>
       <form class="wait-form box" id="waitForm" novalidate>
-        <p class="form-title">1기 대기자 등록<span>WAITLIST</span></p>
+        <p class="form-title">5일 무료 체험 신청</p>
         <label class="fld"><span>이름 <em>필수</em></span><input id="wName" name="name" autocomplete="name" required maxlength="30"></label>
         <label class="fld"><span>카카오톡 아이디 <em>필수</em></span><input id="wKakao" name="kakao" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="40"></label>
-        <label class="agree"><input type="checkbox" id="wAgree" required><span>대기자 명단에 이름 일부(예: 박*수)가 공개되는 것과, 챌린지 안내를 위해 카카오톡 아이디를 수집하는 것에 동의합니다. 수집한 정보는 챌린지 안내에만 쓰고, 챌린지가 끝나면 삭제합니다.</span></label>
+        <label class="fld"><span>전화번호 <em>필수</em></span><input id="wPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" required maxlength="13"></label>
+        <label class="agree"><input type="checkbox" id="wAgree" required><span>신청자 명단에 이름 일부(예: 박*수)가 공개되는 것과, 챌린지 안내를 위해 카카오톡 아이디와 전화번호를 수집하는 것에 동의합니다. 수집한 정보는 챌린지 안내에만 쓰고, 챌린지가 끝나면 삭제합니다.</span></label>
         <p class="form-err" id="formErr" role="alert" hidden></p>
-        <button class="btn" type="submit" id="wSubmit">대기자 등록</button>
-        <p class="form-ok" id="formOk" role="status" hidden>등록됐어요! 명단에는 몇 분 안에 반영돼요. 시작 전에 카톡으로 먼저 인사드릴게요.</p>
+        <button class="btn" type="submit" id="wSubmit">무료 체험 신청</button>
+        <p class="trust"><img src="data:image/webp;base64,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" width="28" height="28" alt="" class="av-xs">JAE 팀장이 직접 연락드려요 · 비용 없음</p>
+        <p class="form-ok" id="formOk" role="status" hidden>신청됐어요! 명단에는 몇 분 안에 반영돼요. 시작 전에 카톡으로 먼저 인사드릴게요.</p>
       </form>
     </div>
   </div>
@@ -824,10 +814,11 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
       <a class="help" href="https://open.kakao.com/o/snFuYkZi" target="_blank" rel="noopener"><span class="av"><img src="data:image/webp;base64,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" width="52" height="52" alt="JAE 팀장"></span><span><b>JAE 팀장에게 바로 물어보기</b><small>카카오톡 1:1 · 제가 직접 답해요</small></span><span class="go">채팅 ›</span></a>
     </div>
     <div class="faq-list">
-      <details><summary>수업 없는 날엔 뭘 하나요?<span class="pm" aria-hidden="true"></span></summary><p>레벨테스트에서 찾은 약점에 맞춰 영작, 받아쓰기, 쉐도잉 중에서 과제를 드려요. 진행은 제가 처음부터 끝까지 챙겨요.</p></details>
-      <details><summary>레벨테스트는 정말 무료인가요?<span class="pm" aria-hidden="true"></span></summary><p>네. 선생님과 1:1 대화, 결과 설명까지 비용은 받지 않아요.</p></details>
-      <details><summary>상담을 받으면 꼭 등록해야 하나요?<span class="pm" aria-hidden="true"></span></summary><p>아니에요. 결과를 보고 필요하다고 느끼실 때 직접 결정하시면 됩니다.</p></details>
-      <details><summary>영어를 거의 못 해도 괜찮나요?<span class="pm" aria-hidden="true"></span></summary><p>괜찮아요. 지금 어디까지 말할 수 있는지 보려는 거라, 막혀도 그 자체가 좋은 자료가 돼요.</p></details>
+      <details><summary>수업 없는 날엔 뭘 하나요?<span class="pm" aria-hidden="true"></span></summary><p>수업에서 찾은 약점에 맞춰 영작, 받아쓰기, 쉐도잉 중에서 과제를 드려요. 진행은 제가 처음부터 끝까지 챙겨요.</p></details>
+      <details><summary>5일 무료 체험은 정말 무료인가요?<span class="pm" aria-hidden="true"></span></summary><p>네. 5일 동안 매일 한 문장, 1:1 피드백까지 비용은 받지 않아요.</p></details>
+      <details><summary>체험하면 꼭 등록해야 하나요?<span class="pm" aria-hidden="true"></span></summary><p>아니에요. 5일 해 보고 필요하다고 느끼실 때 직접 결정하시면 됩니다.</p></details>
+      <details><summary>전화번호는 왜 받나요?<span class="pm" aria-hidden="true"></span></summary><p>카톡이 닿지 않을 때 연락드리려고 받아요. 챌린지 안내에만 쓰고, 끝나면 지워요.</p></details>
+      <details><summary>영어를 거의 못 해도 괜찮나요?<span class="pm" aria-hidden="true"></span></summary><p>괜찮아요. 하루 한 문장이라 처음이어도 따라올 수 있어요. 막혀도 그 자체가 좋은 자료가 돼요.</p></details>
       <details><summary>수강료는 얼마인가요?<span class="pm" aria-hidden="true"></span></summary><p>수강료와 회차는 레벨과 목표를 보고 상담에서 안내해 드려요.</p></details>
       <details><summary>수업을 미루거나 환불할 수 있나요?<span class="pm" aria-hidden="true"></span></summary><p>연기와 환불 규정은 상담에서 자세히 안내해 드려요.</p></details>
       <details><summary>선생님을 바꿀 수 있나요?<span class="pm" aria-hidden="true"></span></summary><p>선생님 변경은 상담에서 자세히 안내해 드려요.</p></details>
@@ -840,13 +831,14 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
   <section class="close">
     <div class="wrap">
       <p class="today">오늘 소리 내서 말해 볼 한 문장</p>
-      <p class="chosen en" id="chosen" lang="en" aria-live="polite">Sorry, could you say that again?</p>
-      <p class="chosen-ko" id="chosenKo">다시 한번 말씀해 주시겠어요?</p>
+      <p class="scene">“내일 회의, 영어로 진행해 줄 수 있어요?”라는 부탁을 받는다면</p>
+      <p class="chosen en" lang="en">Sure, I can do it in English.</p>
+      <p class="chosen-ko">물론이죠, 영어로 할게요.<br>이 한마디, 망설임 없이 하고 싶지 않나요?</p>
       <div class="big">
         <h2>오늘, 한 문장부터.</h2>
         <div class="cta">
-          <a class="btn lime big-cta" href="https://forms.gle/FcbpLiPYfmcZhzoZ8" target="_blank" rel="noopener">무료 레벨테스트 신청 <span class="arr">↗</span></a>
-          <a class="text-link on-dark" href="#waitlist">5일 챌린지 대기자 등록 <span aria-hidden="true">↑</span></a>
+          <a class="btn lime big-cta" href="#waitlist">5일 무료 체험 신청 <span class="arr" aria-hidden="true">↑</span></a>
+          <a class="text-link on-dark" href="https://open.kakao.com/o/snFuYkZi" target="_blank" rel="noopener">카톡으로 먼저 물어보기 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
@@ -863,18 +855,18 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
         </div>
         <div>
           <h3>바로가기</h3>
-          <ul><li><a href="#waitlist">5일 챌린지</a></li><li><a href="#how">시작하는 법</a></li><li><a href="#mentor">JAE 팀장</a></li><li><a href="#faq">자주 묻는 질문</a></li></ul>
+          <ul><li><a href="#waitlist">5일 무료 체험</a></li><li><a href="#mentor">JAE 팀장</a></li><li><a href="#faq">자주 묻는 질문</a></li></ul>
         </div>
         <div>
           <h3>무료</h3>
-          <ul><li><a href="https://forms.gle/FcbpLiPYfmcZhzoZ8" target="_blank" rel="noopener">레벨테스트 신청</a></li><li><a href="#pick">막힐 때 한 문장</a></li><li><a href="https://drive.google.com/file/d/1LqNja43qE-VbrVbiTjK9_-a5irZWlBms/view" target="_blank" rel="noopener">무료 자료 (PDF)</a></li></ul>
+          <ul><li><a href="#waitlist">5일 무료 체험 신청</a></li><li><a href="#pick">막힐 때 한 문장</a></li><li><a href="https://drive.google.com/file/d/1LqNja43qE-VbrVbiTjK9_-a5irZWlBms/view" target="_blank" rel="noopener">무료 자료 (PDF)</a></li></ul>
         </div>
         <div>
           <h3>함께</h3>
           <ul><li><a href="https://open.kakao.com/o/snFuYkZi" target="_blank" rel="noopener">카카오톡 1:1 문의</a></li><li><a href="https://www.instagram.com/the_unmute_space/" target="_blank" rel="noopener">인스타그램 @the_unmute_space</a></li></ul>
         </div>
       </div>
-      <p class="legal"><span translate="no">© 2026 언뮤트 · The Unmute Space</span><span>상담과 레벨테스트는 줌으로 진행해요</span></p>
+      <p class="legal"><span translate="no">© 2026 언뮤트 · The Unmute Space</span><span>상담은 줌으로 진행해요</span></p>
     </div>
   </footer>
 </div>
@@ -903,7 +895,7 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
   onScroll();
 
   // 아래 띠: 실제로 있는 안내만
-  const items = ['5일 영어 말하기 챌린지 1기 대기자 모집 중', '무료 레벨테스트 · 선생님과 1:1 대화 7~8분', '막힐 때 한 문장 · Sorry, could you say that again?', '상담과 레벨테스트는 줌으로', '인스타그램 @the_unmute_space'];
+  const items = ['5일 무료 체험 · 1월 말하기 챌린지', '막힐 때 한 문장 · Sorry, could you say that again?', '인스타그램 @the_unmute_space'];
   const track = document.getElementById('track');
   if (track) [...items, ...items].forEach(t => { const s = document.createElement('span'); s.textContent = t; track.append(s); });
 
@@ -1001,7 +993,7 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
   const board = document.getElementById('board'), tabs = [...document.querySelectorAll('.tabs button')];
   const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const render = () => { board.innerHTML = data[tab].map((r, i) => '<li><button type="button" data-i="' + i + '" aria-pressed="' + (pick[0] === tab && pick[1] === i) + '"><span class="en" lang="en">' + esc(r[0]) + '</span><span class="ko">' + esc(r[1]) + '</span></button></li>').join(''); };
-  const choose = (t, i) => { pick = [t, i]; if (matchMedia('(max-width: 900px)').matches) speak.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'center' }); setTarget(data[t][i][0].replace('…', '').replace(/\s+([?.])/g, '$1').trim()); document.getElementById('chosen').textContent = data[t][i][0]; document.getElementById('chosenKo').textContent = data[t][i][1]; render(); };
+  const choose = (t, i) => { pick = [t, i]; if (matchMedia('(max-width: 900px)').matches) speak.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'center' }); setTarget(data[t][i][0].replace('…', '').replace(/\s+([?.])/g, '$1').trim()); render(); };
   render();
   board.addEventListener('click', e => { const b = e.target.closest('button'); if (b) choose(tab, +b.dataset.i); });
   tabs.forEach(b => b.addEventListener('click', () => {
@@ -1025,7 +1017,7 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
   const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTetHn0nC1WLvvDdnLqG07uDulWY3ZB1axy74KasLRBfNESu7U7CRvpehZNNguq8ZVvkEbG7zCS2zOb/pub?gid=1484243328&single=true&output=csv';
   // 2) 구글폼 "미리 채워진 링크 받기"에서 나온 폼 ID와 entry 번호
   const FORM_ID = '1FAIpQLSfUR9m6qfZ64YZc9y0GOA9GTO6Idt9JVS2bGEJh6rVYFGdhBg';
-  const ENTRY = { name: '817560949', kakao: '565753324', moment: '917907601', agree: '1843798273' };
+  const ENTRY = { name: '817560949', kakao: '565753324', phone: '917907601', agree: '1843798273' };
   const AGREE_VALUE = '동의합니다'; // 폼의 동의 체크 항목 문구와 똑같이
   // ───────────────────────────────────────────────────────────
 
@@ -1035,6 +1027,9 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
   const KEY = 'unmute-wait-pending';
   let cap = 0, count = 0, names = [], loaded = false;
   const SHOW_FROM = 5; // 이 수 이상 모이면 숫자와 가린 명단을 보여 줘요
+  // 이번 달 챌린지 (달이 바뀌면 여기만 고치기)
+  const ROUND = { name: '1월', close: new Date('2027-01-10T23:59:59+09:00'), closeText: '1월 10일(일) 마감', start: '1월 11일(월)부터 5일 동안 진행해요.' };
+  const closed = () => Date.now() > ROUND.close.getTime();
 
   // 내 이름 가리기 (내 화면에만 쓰고, 진짜 이름은 어디에도 저장하지 않음)
   const mask = n => {
@@ -1078,24 +1073,31 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
     if (!loaded) return;
     const qCap = $('qCap');
     // 신청자가 적을 땐 숫자와 명단을 숨겨요 (0명, 1명 같은 숫자는 보여 주지 않기)
+    if (closed()) {
+      seats.hidden = true; list.hidden = true; if (qCap) qCap.hidden = true;
+      band.textContent = ROUND.name + ' 모집은 마감됐어요';
+      note.hidden = false; note.textContent = '지금 남겨 주시면 다음 달 챌린지 시작 전에 먼저 연락드려요.';
+      return;
+    }
     if (total < SHOW_FROM) {
       seats.hidden = true; list.hidden = true; if (qCap) qCap.hidden = true;
       band.textContent = '';
-      band.append('1기 정원 ' + (cap || 20) + '명 · ');
-      band.append(el('b', '', '선착순으로 받아요'));
-      note.hidden = false; note.textContent = '시작 날짜는 대기자분들께 카톡으로 먼저 알려 드려요.';
+      band.append(ROUND.name + ' 정원 ' + (cap || 10) + '명 · 선착순 · ');
+      band.append(el('b', '', ROUND.closeText));
+      note.hidden = false; note.textContent = ROUND.start + ' 시작 전에 카톡으로 먼저 인사드릴게요.';
       return;
     }
-    seats.hidden = false; list.hidden = false; if (qCap) qCap.hidden = false; note.hidden = true;
+    seats.hidden = false; list.hidden = false; if (qCap) qCap.hidden = false;
+    note.hidden = false; note.textContent = ROUND.start;
     if (cap > 0 && total >= cap) {
-      band.textContent = '정원이 찼어요. 지금 신청하면 대기 순번으로 올라가요';
+      band.textContent = ROUND.name + ' 정원이 찼어요. 지금 신청하면 대기 순번으로 올라가요';
       band.classList.add('full');
     } else if (cap > 0) {
       band.textContent = '';
-      band.append(total + '명이 기다리고 있어요 · ');
-      band.append(el('b', '', '남은 자리 ' + (cap - total) + '명'));
+      band.append(total + '명 신청 · ');
+      band.append(el('b', '', '남은 자리 ' + (cap - total) + '명 · ' + ROUND.closeText));
     } else {
-      band.textContent = total + '명이 기다리고 있어요';
+      band.textContent = total + '명 신청';
     }
     for (let i = 0; i < cap; i++) seats.append(el('i', i < count ? 'taken' : (mine && i === count ? 'mine' : '')));
     const people = names.map(n => ({ n, mine: false }));
@@ -1129,26 +1131,29 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
       if (!count) count = names.length;
       loaded = true; render(false);
     } catch (e) {
-      band.textContent = '1기 대기자를 받고 있어요 · 선착순';
+      band.textContent = closed() ? ROUND.name + ' 모집은 마감됐어요' : ROUND.name + ' 정원 10명 · 선착순 · ' + ROUND.closeText;
     }
   }
 
   form.addEventListener('submit', async e => {
     e.preventDefault();
     err.hidden = true; ok.hidden = true;
-    const name = $('wName'), kakao = $('wKakao'), agree = $('wAgree');
-    [name, kakao].forEach(f => f.removeAttribute('aria-invalid'));
+    const name = $('wName'), kakao = $('wKakao'), phone = $('wPhone'), agree = $('wAgree');
+    const digits = phone.value.replace(/[^0-9]/g, '');
+    [name, kakao, phone].forEach(f => f.removeAttribute('aria-invalid'));
     const miss = [];
     if (!name.value.trim()) { miss.push('이름'); name.setAttribute('aria-invalid', 'true'); }
     if (!kakao.value.trim()) { miss.push('카카오톡 아이디'); kakao.setAttribute('aria-invalid', 'true'); }
+    if (!/^01[0-9]{8,9}$/.test(digits)) { miss.push('전화번호'); phone.setAttribute('aria-invalid', 'true'); }
     if (!agree.checked) miss.push('동의 체크');
-    if (miss.length) { err.textContent = miss.join(', ') + '를 확인해 주세요.'; err.hidden = false; (miss[0] === '이름' ? name : miss[0] === '동의 체크' ? agree : kakao).focus(); return; }
+    if (miss.length) { err.textContent = miss.join(', ') + '를 확인해 주세요.'; err.hidden = false; ({ '이름': name, '카카오톡 아이디': kakao, '전화번호': phone, '동의 체크': agree })[miss[0]].focus(); return; }
     if (!FORM_ID || !ENTRY.name || !ENTRY.kakao) { err.textContent = '아직 신청 받을 준비 중이에요. 조금만 기다려 주세요.'; err.hidden = false; return; }
 
     btn.disabled = true; btn.textContent = '보내는 중…';
     const body = new URLSearchParams();
     body.append('entry.' + ENTRY.name, name.value.trim());
     body.append('entry.' + ENTRY.kakao, kakao.value.trim());
+    if (ENTRY.phone) body.append('entry.' + ENTRY.phone, digits.replace(/^(\d{3})(\d{3,4})(\d{4})$/, '$1-$2-$3'));
     if (ENTRY.agree) body.append('entry.' + ENTRY.agree, AGREE_VALUE);
     try {
       // 구글폼은 답을 돌려주지 않아서(no-cors) 보낸 것까지만 알 수 있다
@@ -1157,11 +1162,11 @@ h3,.ledger .what,.duo dt,.faq-list summary,.fld>span,.tabs button,.nav a,.brand 
       form.reset();
       ok.hidden = false;
       render(true);
-      if (!loaded) { band.textContent = '등록을 받았어요. 시작 전에 카톡으로 먼저 연락드릴게요.'; }
+      if (!loaded) { band.textContent = '신청을 받았어요. 시작 전에 카톡으로 먼저 연락드릴게요.'; }
     } catch (x) {
       err.textContent = '보내지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.'; err.hidden = false;
     } finally {
-      btn.disabled = false; btn.textContent = '대기자 등록';
+      btn.disabled = false; btn.textContent = '무료 체험 신청';
     }
   });
 
